@@ -1,7 +1,7 @@
 [
   {
-    "id": 2600,
-    "created_at": "2027-01-01 11:02:06",
+    "id": 2610,
+    "created_at": "2027-01-02 10:20:52",
     "title": "הזדמנויות מוצר",
     "kind": "product",
     "audience": "כללי",
@@ -11,8 +11,8 @@
     "status": "approved"
   },
   {
-    "id": 2599,
-    "created_at": "2027-01-01 11:02:06",
+    "id": 2609,
+    "created_at": "2027-01-02 10:20:52",
     "title": "מחקר מתחרים ראשוני",
     "kind": "research",
     "audience": "כללי",
@@ -22,8 +22,8 @@
     "status": "approved"
   },
   {
-    "id": 2598,
-    "created_at": "2027-01-01 11:02:06",
+    "id": 2608,
+    "created_at": "2027-01-02 10:20:52",
     "title": "המלצות לדפי נחיתה",
     "kind": "recommendation",
     "audience": "כללי",
@@ -33,8 +33,8 @@
     "status": "approved"
   },
   {
-    "id": 2597,
-    "created_at": "2027-01-01 11:02:06",
+    "id": 2607,
+    "created_at": "2027-01-02 10:20:52",
     "title": "מחקר שוק להנהלת חשבונות",
     "kind": "research",
     "audience": "הנהלת חשבונות / בק אופיס פיננסי",
@@ -44,8 +44,8 @@
     "status": "pending_approval"
   },
   {
-    "id": 2596,
-    "created_at": "2027-01-01 11:02:06",
+    "id": 2606,
+    "created_at": "2027-01-02 10:20:52",
     "title": "מחקר שוק לעורכי דין",
     "kind": "research",
     "audience": "עורכי דין / משרדי עורכי דין",
@@ -55,8 +55,8 @@
     "status": "pending_approval"
   },
   {
-    "id": 2595,
-    "created_at": "2027-01-01 11:02:06",
+    "id": 2605,
+    "created_at": "2027-01-02 10:20:52",
     "title": "מחקר שוק לנדל\"ן",
     "kind": "research",
     "audience": "סוכני נדל\"ן / מתווכים",
@@ -66,8 +66,8 @@
     "status": "approved"
   },
   {
-    "id": 2594,
-    "created_at": "2027-01-01 11:02:06",
+    "id": 2604,
+    "created_at": "2027-01-02 10:20:52",
     "title": "מחקר שוק ל-HR",
     "kind": "research",
     "audience": "אנשי HR / גיוס",
@@ -77,8 +77,8 @@
     "status": "approved"
   },
   {
-    "id": 2593,
-    "created_at": "2027-01-01 11:02:06",
+    "id": 2603,
+    "created_at": "2027-01-02 10:20:52",
     "title": "מחקר שוק לרואי חשבון",
     "kind": "research",
     "audience": "רואי חשבון / פיננסים",
@@ -88,8 +88,8 @@
     "status": "approved"
   },
   {
-    "id": 2592,
-    "created_at": "2027-01-01 11:02:06",
+    "id": 2602,
+    "created_at": "2027-01-02 10:20:52",
     "title": "מחקר שוק לפרילנסרים",
     "kind": "research",
     "audience": "פרילנסרים / מנהלי צוות עצמאיים",
@@ -99,8 +99,8 @@
     "status": "approved"
   },
   {
-    "id": 2591,
-    "created_at": "2027-01-01 11:02:06",
+    "id": 2601,
+    "created_at": "2027-01-02 10:20:52",
     "title": "מסמך קהלי יעד מאוחד",
     "kind": "report",
     "audience": "כללי",
